@@ -1,0 +1,11 @@
+{
+	"modules": [
+		{
+			"name": "godot",
+			"files": [
+				"vendor/godot-cpp/include/**",
+				"build/Debug/vendor/godot-cpp/gen/include/**"
+			]
+		}
+	]
+}

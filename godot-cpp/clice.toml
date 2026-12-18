@@ -1,0 +1,3 @@
+[[rules]]
+patterns = ["build/**/gen/*.cppm"]
+background_index = false
